@@ -1,0 +1,14 @@
+.idea
+.vscode
+docker-compose.yml
+.env*
+!.env.sample
+dist
+data
+ormconfig.json
+node_modules
+debug
+proto
+.npmrc
+src/integrations/bingo-machine/dwh-integration/sample.json
+curls
